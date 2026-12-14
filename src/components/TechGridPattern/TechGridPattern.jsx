@@ -1,5 +1,5 @@
-import { motion } from "framer-motion";
-
+// Arka plan ızgarası. Nabız animasyonu framer-motion yerine saf CSS ile
+// (opacity + transform) yapılır: JS çalıştırmaz, yalnızca compositor'da çalışır.
 export function TechGridPattern({
   color = "var(--grid-color)",
   backgroundColor = "transparent",
@@ -26,20 +26,11 @@ export function TechGridPattern({
         }}
       />
 
-      <motion.div
-        className="absolute inset-0 z-0"
+      <div
+        className="tech-grid-pulse absolute inset-0 z-0"
         style={{
           backgroundImage: `radial-gradient(circle at 50% 50%, ${color} 3px, transparent 3px)`,
           backgroundSize: "20px 20px",
-        }}
-        animate={{
-          opacity: [0.3, 0.6, 0.3],
-          scale: [1, 1.02, 1],
-        }}
-        transition={{
-          duration: 8,
-          repeat: Infinity,
-          ease: "easeInOut",
         }}
       />
 

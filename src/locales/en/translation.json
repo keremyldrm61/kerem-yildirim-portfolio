@@ -16,21 +16,22 @@
     }
   },
   "hero": {
-    "role": "FULL-STACK DEVELOPER",
+    "role": "FRONTEND DEVELOPER",
     "greeting": "Hi, I'm",
-    "description": "I am a Full-Stack Developer with hands-on experience as a Team Lead and Scrum Master in collaborative team projects, focusing on both full-stack and frontend development. Utilizing HTML5, CSS3, JavaScript, React, Node.js, MongoDB, and TypeScript, I build end-to-end, responsive, and high-performance web applications.",
-    "contactBtn": "Contact Me"
+    "description": "A Frontend Developer focused on React.js, TypeScript and JavaScript. I build user-centric, high-performance and responsive web interfaces with HTML5 and CSS3, backed by hands-on experience as a Team Lead and Scrum Master in collaborative team projects.",
+    "contactBtn": "Contact Me",
+    "downloadCv": "Download CV"
   },
   "about": {
     "subtitle": "Who I Am",
     "titleMain": "About",
     "titleSub": "My Journey",
-    "p1_start": "I am a passionate Full-Stack Web Developer dedicated to building modern, high-performance web applications. My journey in software development is driven by a constant desire to turn complex problems into intuitive, user-centric digital experiences.",
-    "p1_bold": "From scalable backend architectures",
-    "p1_end": "to pixel-perfect frontends, I thrive on crafting complete, end-to-end solutions.",
-    "p2": "Having successfully completed an intensive Full-Stack Developer program at GoIT, I have cultivated strong expertise in technologies like React, JavaScript and TypeScript. Whether acting as a Scrum Master in collaborative agile environments or independently deploying robust applications, my core focus remains on writing clean, maintainable code and delivering impactful results.",
+    "p1_start": "I am a Frontend Developer focused on React.js, TypeScript and JavaScript, building user-centric, high-performance web interfaces with HTML5, CSS3 and responsive design.",
+    "p1_bold": "During GoIT's 10-month Full Stack Developer program, I took on Scrum Master, Team Lead and developer roles in 4 team projects;",
+    "p1_end": "afterwards I built Travel Trucks, PetLove and Psychologists Services end-to-end as individual projects using TypeScript, Redux Toolkit and Firebase.",
+    "p2": "I have project experience in REST API integration, global state management, form validation, Git-based workflows with Pull Requests and Code Reviews, and deployment on Vercel. My focus is writing clean, maintainable code and shipping fast, accessible interfaces.",
     "stats": {
-      "exp": "Years Experience",
+      "teamProjects": "Team Projects",
       "projects": "Projects Completed",
       "certs": "Certificates Earned",
       "commits": "GitHub Commits"
@@ -46,13 +47,14 @@
         "subtitle": "Building responsive, high-performance and user-centric interfaces."
       },
       "backend": {
-        "title": "Backend & Database",
-        "subtitle": "Developing scalable server-side architectures and secure REST APIs."
+        "title": "Backend & API",
+        "subtitle": "Integrating Firebase, REST APIs and authentication flows into the frontend."
       },
       "tools": {
-        "title": "Tools & DevOps",
-        "subtitle": "Managing version control, workflow management and modern toolings.",
-        "teamLead": "Scrum / Agile / Team Lead"
+        "title": "Tools & Workflow",
+        "subtitle": "Version control, build tooling, deployment and agile teamwork.",
+        "teamLead": "Scrum / Team Lead",
+        "codeReview": "Pull Request & Code Review"
       }
     }
   },
@@ -61,33 +63,33 @@
     "titleMain": "Featured ",
     "titleHighlight": "Projects",
     "items": {
-      "focusFrame": {
-        "role": "Frontend Developer",
-        "desc": "A modern photography portfolio designed to showcase visual work, featuring a minimalist aesthetic and a responsive layout, built entirely with HTML and CSS."
+      "psychologists": {
+        "role": "Individual Project",
+        "desc": "A full-stack web app built with React and TypeScript where users filter psychologists by specialization, rating and price, save favorites and request appointments. Firebase Authentication handles sign-up/login, while Firebase Realtime Database stores psychologist data and per-user favorites. Reusable business logic lives in Custom Hooks, forms are validated with React Hook Form + Yup, and a CSS Variables-based multi-theme system (Green, Blue, Orange) is built in. Deployed on Vercel."
       },
-      "cinemania": {
-        "role": "Frontend Developer",
-        "desc": "A dynamic platform powered by TMDB API integration, enabling users to discover the latest movies. It features advanced search, year-based filtering, and personalized library management capabilities."
+      "petlove": {
+        "role": "Individual Project",
+        "desc": "A pet adoption platform with type-safe listing, filtering, favorites and new-listing flows built in TypeScript. Integrates JWT-based authentication, user-specific data management and image uploads via the Cloudinary API. Forms are validated with React Hook Form, Formik and Yup, and global state is managed with Redux Toolkit."
       },
-      "moneyGuard": {
-        "role": "Scrum Master & Developer",
-        "desc": "A financial management application that enables users to analyze their expenses through visual charts and category-based data. It features secure token-based session management and robust form validation."
+      "travelTrucks": {
+        "role": "Individual Project",
+        "desc": "The frontend of a campervan rental platform, built end-to-end with React.js. Listing, search and filtering flows are integrated over a REST API, with async data and global state handled by Redux Toolkit and createAsyncThunk. Multi-page navigation is set up with React Router v6 on top of a reusable component architecture."
       },
       "slimMoms": {
         "role": "Team Lead & Full-Stack Developer",
-        "desc": "A full-stack application that calculates daily calorie requirements based on individual goals and supports diet tracking. As the team lead, I managed the project infrastructure, task allocation, and frontend-backend integration."
+        "desc": "A health and nutrition tracking app. As Team Lead of a 7-person team, I coordinated frontend and backend development, built authentication, user-specific data management and REST API integration, and managed deployments on Vercel and Render. I enforced code quality through Pull Request, branch and merge workflows and contributed to the Swagger API documentation."
       },
-      "travelTrucks": {
+      "moneyGuard": {
+        "role": "Scrum Master & Frontend Developer",
+        "desc": "A personal finance management app built by an 8-person team, where I led task tracking and Scrum processes. I developed the registration module with client-side form validation, integrated the GoIT Wallet REST API and token-based authentication, and persisted session data with Redux Persist."
+      },
+      "focusFrame": {
+        "role": "Scrum Master & Frontend Developer",
+        "desc": "A responsive photography school website built with Vite. Through layout checks and bug fixes I optimized performance and raised the PageSpeed Insights desktop score to 99."
+      },
+      "cinemania": {
         "role": "Frontend Developer",
-        "desc": "A campervan rental platform featuring comprehensive filtering, favorites management, and seamless booking workflows. REST API integration was implemented using Axios and MockAPI, with the global state optimized for improved performance and maintainability."
-      },
-      "psychologists": {
-        "role": "Full-Stack Developer",
-        "desc": "A Firebase-powered appointment booking system that allows users to filter experienced psychologists based on their areas of expertise and consultation fees. The application features dynamic theme options and is built with TypeScript to ensure type safety."
-      },
-      "petlove": {
-        "role": "Full-Stack Developer",
-        "desc": "A pet adoption platform that enables users to securely create and manage listings through JWT-based authentication and Cloudinary REST API integration. Asynchronous data flow is efficiently managed using Redux Toolkit."
+        "desc": "A responsive movie discovery app built with a 10-person team on top of an external movie API. I developed the search, filtering and movie details modal features, and deployed the project to GitHub Pages using a Git-based workflow."
       }
     }
   },
@@ -131,7 +133,7 @@
     }
   },
   "footer": {
-    "bio": "Full-Stack Developer dedicated to building scalable, modern, and user-centric web applications.",
+    "bio": "Frontend Developer building user-centric, high-performance web interfaces with React and TypeScript.",
     "links": {
       "github": "GitHub",
       "linkedin": "LinkedIn",

@@ -175,7 +175,7 @@ In the project directory, you can run the following scripts:
 
 **Kerem Yıldırım**
 
-- Full-Stack Developer
+- Frontend Developer
 - 🌐 [GitHub Profile](https://github.com/keremyldrm61)
 - 👔 [LinkedIn Profile](https://www.linkedin.com/in/kerem-yildirim-ky)
 - 📧 [keremyldrm1670@gmail.com](mailto:keremyldrm1670@gmail.com)

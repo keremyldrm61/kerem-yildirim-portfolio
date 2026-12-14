@@ -4,7 +4,23 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kerem Yıldırım | Portfolio</title>
+    <title>Kerem Yıldırım | Frontend Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Kerem Yıldırım — Frontend Developer focused on React.js, TypeScript and JavaScript. Projects, skills, certificates and CV."
+    />
+    <meta name="theme-color" content="#0a0a0a" />
+    <!-- 3D sahne ertelenmiş yüklenir; DNS çözümlemesini yine de önceden yap -->
+    <link rel="dns-prefetch" href="https://prod.spline.design" />
+    <!-- Tema sınıfını ilk boyamadan önce uygula (açık/koyu tema geçiş titremesini önler) -->
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t ? t === "dark" : matchMedia("(prefers-color-scheme: dark)").matches) {
+          document.documentElement.classList.add("dark");
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>

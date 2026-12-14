@@ -1,85 +1,160 @@
 import { useTranslation } from "react-i18next";
 import focusFrameImage from "../../assets/images/focus-frame.webp";
+import focusFrameImageSm from "../../assets/images/focus-frame-640.webp";
 import cinemaniaImage from "../../assets/images/cinemania.webp";
+import cinemaniaImageSm from "../../assets/images/cinemania-640.webp";
 import moneyGuardImage from "../../assets/images/money-guard.webp";
+import moneyGuardImageSm from "../../assets/images/money-guard-640.webp";
 import slimMomsImage from "../../assets/images/slim-moms.webp";
+import slimMomsImageSm from "../../assets/images/slim-moms-640.webp";
 import travelTrucksImage from "../../assets/images/travel-trucks.webp";
+import travelTrucksImageSm from "../../assets/images/travel-trucks-640.webp";
 import psychologistsServicesImage from "../../assets/images/psychologists-services.webp";
+import psychologistsServicesImageSm from "../../assets/images/psychologists-services-640.webp";
 import petloveImage from "../../assets/images/petlove.webp";
+import petloveImageSm from "../../assets/images/petlove-640.webp";
+
+// Görseller 1200px (masaüstü/retina) ve 640px (mobil) olarak iki boyutta sunulur.
+const IMAGE_SIZES = "(min-width: 1024px) 600px, 100vw";
 
 const Projects = () => {
   const { t } = useTranslation();
 
+  // Sıralama ve içerik CV ile birebir uyumludur: önce bireysel, sonra GoIT takım projeleri.
   const projectsData = [
     {
       id: 1,
-      title: "Focus Frame",
-      description: t("projects.items.focusFrame.desc"),
-      techStack: ["HTML", "CSS"],
-      role: t("projects.items.focusFrame.role"),
-      githubLink: "https://github.com/Focus-Frame-2-0/goit-focusframe-2",
-      liveLink: "https://focus-frame-2-0.github.io/goit-focusframe-2/",
-      image: focusFrameImage,
+      title: "Psychologists Services",
+      description: t("projects.items.psychologists.desc"),
+      techStack: [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Firebase Auth",
+        "Realtime Database",
+        "Custom Hooks",
+        "React Hook Form",
+        "Yup",
+        "CSS Modules",
+        "Vercel",
+      ],
+      role: t("projects.items.psychologists.role"),
+      githubLink: "https://github.com/keremyldrm61/psychologists-services",
+      liveLink: "https://psychologists-services-dusky.vercel.app/",
+      image: psychologistsServicesImage,
+      imageSm: psychologistsServicesImageSm,
+      width: 1200,
+      height: 593,
     },
     {
       id: 2,
-      title: "Cinemania",
-      description: t("projects.items.cinemania.desc"),
-      techStack: ["HTML", "CSS", "JavaScript", "TMDB API"],
-      role: t("projects.items.cinemania.role"),
-      githubLink: "https://github.com/january-javaScript-project/cinemania",
-      liveLink: "https://january-javascript-project.github.io/cinemania/",
-      image: cinemaniaImage,
+      title: "PetLove",
+      description: t("projects.items.petlove.desc"),
+      techStack: [
+        "React 18",
+        "TypeScript",
+        "Vite",
+        "Redux Toolkit",
+        "React Router",
+        "Axios",
+        "Cloudinary",
+        "React Hook Form",
+        "Yup",
+        "CSS Modules",
+      ],
+      role: t("projects.items.petlove.role"),
+      githubLink: "https://github.com/keremyldrm61/petlove",
+      liveLink: "https://petlove-drab.vercel.app/",
+      image: petloveImage,
+      imageSm: petloveImageSm,
+      width: 1200,
+      height: 488,
     },
     {
       id: 3,
-      title: "Money Guard",
-      description: t("projects.items.moneyGuard.desc"),
-      techStack: ["React", "Redux Toolkit", "Formik", "REST API"],
-      role: t("projects.items.moneyGuard.role"),
-      githubLink: "https://github.com/goit-react-project/money-guard",
-      liveLink: "https://goit-react-money-guard.vercel.app/",
-      image: moneyGuardImage,
+      title: "Travel Trucks",
+      description: t("projects.items.travelTrucks.desc"),
+      techStack: [
+        "React.js",
+        "Redux Toolkit",
+        "React Router",
+        "CSS Modules",
+        "REST API",
+      ],
+      role: t("projects.items.travelTrucks.role"),
+      githubLink: "https://github.com/keremyldrm61/travel-trucks",
+      liveLink: "https://travel-trucks-steel-ten.vercel.app/",
+      image: travelTrucksImage,
+      imageSm: travelTrucksImageSm,
+      width: 1200,
+      height: 594,
     },
     {
       id: 4,
       title: "Slim Moms",
       description: t("projects.items.slimMoms.desc"),
-      techStack: ["React", "Node.js", "MongoDB", "Swagger"],
+      techStack: [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST API",
+        "Swagger",
+      ],
       role: t("projects.items.slimMoms.role"),
       githubLink: "https://github.com/slim-moms-project/slim-moms",
       liveLink: "https://slim-moms-nine.vercel.app/",
       image: slimMomsImage,
+      imageSm: slimMomsImageSm,
+      width: 1200,
+      height: 598,
     },
     {
       id: 5,
-      title: "Travel Trucks",
-      description: t("projects.items.travelTrucks.desc"),
-      techStack: ["React", "Vite", "Redux", "Axios"],
-      role: t("projects.items.travelTrucks.role"),
-      githubLink: "https://github.com/keremyldrm61/travel-trucks",
-      liveLink: "https://travel-trucks-steel-ten.vercel.app/",
-      image: travelTrucksImage,
+      title: "Money Guard",
+      description: t("projects.items.moneyGuard.desc"),
+      techStack: [
+        "React",
+        "JavaScript",
+        "Redux",
+        "Redux Persist",
+        "Formik",
+        "Yup",
+        "REST API",
+      ],
+      role: t("projects.items.moneyGuard.role"),
+      githubLink: "https://github.com/goit-react-project/money-guard",
+      liveLink: "https://goit-react-money-guard.vercel.app/",
+      image: moneyGuardImage,
+      imageSm: moneyGuardImageSm,
+      width: 1200,
+      height: 594,
     },
     {
       id: 6,
-      title: "Psychologists Services",
-      description: t("projects.items.psychologists.desc"),
-      techStack: ["React", "TypeScript", "Firebase", "Custom Hooks"],
-      role: t("projects.items.psychologists.role"),
-      githubLink: "https://github.com/keremyldrm61/psychologists-services",
-      liveLink: "https://psychologists-services-dusky.vercel.app/",
-      image: psychologistsServicesImage,
+      title: "FocusFrame",
+      description: t("projects.items.focusFrame.desc"),
+      techStack: ["HTML5", "CSS3", "JavaScript", "Vite", "PageSpeed 99"],
+      role: t("projects.items.focusFrame.role"),
+      githubLink: "https://github.com/FocusFrame2/focus-frame-2",
+      liveLink: "https://focusframe2.github.io/focus-frame-2/",
+      image: focusFrameImage,
+      imageSm: focusFrameImageSm,
+      width: 1200,
+      height: 537,
     },
     {
       id: 7,
-      title: "Petlove",
-      description: t("projects.items.petlove.desc"),
-      techStack: ["React", "TypeScript", "Redux Toolkit", "Cloudinary API"],
-      role: t("projects.items.petlove.role"),
-      githubLink: "https://github.com/keremyldrm61/petlove",
-      liveLink: "https://petlove-drab.vercel.app/",
-      image: petloveImage,
+      title: "Cinemania",
+      description: t("projects.items.cinemania.desc"),
+      techStack: ["HTML5", "CSS3", "JavaScript", "REST API"],
+      role: t("projects.items.cinemania.role"),
+      githubLink: "https://github.com/january-javaScript-project/cinemania",
+      liveLink: "https://january-javascript-project.github.io/cinemania/",
+      image: cinemaniaImage,
+      imageSm: cinemaniaImageSm,
+      width: 1200,
+      height: 493,
     },
   ];
 
@@ -114,8 +189,13 @@ const Projects = () => {
             <div className="h-56 md:h-72 w-full bg-neutral-100 dark:bg-neutral-800/50 relative overflow-hidden">
               <img
                 src={project.image}
+                srcSet={`${project.imageSm} 640w, ${project.image} 1200w`}
+                sizes={IMAGE_SIZES}
+                width={project.width}
+                height={project.height}
                 alt={`${project.title} Project Mockup`}
                 loading="lazy"
+                decoding="async"
                 className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
               />
               {/* Overlay */}

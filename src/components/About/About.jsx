@@ -4,9 +4,9 @@ const About = () => {
   const { t } = useTranslation();
 
   const stats = [
-    { number: "2+", label: t("about.stats.exp") },
-    { number: "7+", label: t("about.stats.projects") },
-    { number: "2+", label: t("about.stats.certs") },
+    { number: "4", label: t("about.stats.teamProjects") },
+    { number: "8", label: t("about.stats.projects") },
+    { number: "2", label: t("about.stats.certs") },
     { number: "500+", label: t("about.stats.commits") },
   ];
 

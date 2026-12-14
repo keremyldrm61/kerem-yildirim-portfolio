@@ -10,30 +10,37 @@ const Skills = () => {
       title: t("skills.categories.frontend.title"),
       subtitle: t("skills.categories.frontend.subtitle"),
       skills: [
-        { name: "HTML / CSS", level: "90%" },
-        { name: "JavaScript", level: "80%" },
-        { name: "React / Redux", level: "85%" },
+        { name: "HTML5 / CSS3", level: "90%" },
+        { name: "JavaScript (ES6+)", level: "85%" },
         { name: "TypeScript", level: "75%" },
+        { name: "React.js", level: "85%" },
+        { name: "Redux / Redux Toolkit", level: "80%" },
+        { name: "React Router", level: "80%" },
+        { name: "React Hook Form / Formik / Yup", level: "80%" },
+        { name: "Tailwind CSS / CSS Modules", level: "85%" },
       ],
     },
     {
       title: t("skills.categories.backend.title"),
       subtitle: t("skills.categories.backend.subtitle"),
       skills: [
-        { name: "Node.js / Express.js", level: "60%" },
-        { name: "MongoDB / Mongoose", level: "60%" },
-        { name: "REST API / Swagger", level: "60%" },
-        { name: "Authentication (JWT/Auth)", level: "60%" },
+        { name: "Firebase (Auth / Realtime DB)", level: "75%" },
+        { name: "REST API / Axios", level: "85%" },
+        { name: "JWT Authentication", level: "70%" },
+        { name: "Cloudinary API / Swagger", level: "65%" },
+        { name: "Node.js / Express.js", level: "55%" },
+        { name: "MongoDB", level: "55%" },
       ],
     },
     {
       title: t("skills.categories.tools.title"),
       subtitle: t("skills.categories.tools.subtitle"),
       skills: [
-        { name: "Git / GitHub", level: "95%" },
-        { name: "Vite / Webpack", level: "85%" },
-        { name: "Vercel", level: "95%" },
-        { name: t("skills.categories.tools.teamLead"), level: "75%" },
+        { name: "Git / GitHub", level: "90%" },
+        { name: "Vite / Webpack / Parcel", level: "80%" },
+        { name: "Vercel / Render / GitHub Pages", level: "90%" },
+        { name: t("skills.categories.tools.codeReview"), level: "80%" },
+        { name: t("skills.categories.tools.teamLead"), level: "80%" },
       ],
     },
   ];
@@ -103,7 +110,7 @@ const Skills = () => {
                 className={`grid grid-cols-1 md:grid-cols-2 gap-6 transition-all duration-500
                     ease-in-out ${
                       isOpen
-                        ? "max-h-125 opacity-100 mt-8"
+                        ? "max-h-250 opacity-100 mt-8"
                         : "max-h-0 opacity-0 pointer-events-none"
                     }`}
               >

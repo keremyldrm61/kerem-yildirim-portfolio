@@ -16,21 +16,22 @@
     }
   },
   "hero": {
-    "role": "FULL-STACK GELİŞTİRİCİ",
+    "role": "FRONTEND DEVELOPER",
     "greeting": "Merhaba, Ben",
-    "description": "Takım projelerinde Takım Lideri ve Scrum Master olarak pratik deneyime sahip, hem full-stack hem de frontend geliştirmeye odaklanan bir Full-Stack Geliştiriciyim. HTML5, CSS3, JavaScript, React, Node.js, MongoDB ve TypeScript kullanarak uçtan uca, duyarlı ve yüksek performanslı web uygulamaları geliştiriyorum.",
-    "contactBtn": "İletişime Geç"
+    "description": "React.js, TypeScript ve JavaScript odaklı bir Frontend Developer'ım. Ekip projelerinde Takım Lideri ve Scrum Master olarak edindiğim deneyimle, HTML5, CSS3 ve responsive tasarım kullanarak kullanıcı odaklı, performanslı web arayüzleri geliştiriyorum.",
+    "contactBtn": "İletişime Geç",
+    "downloadCv": "CV İndir"
   },
   "about": {
     "subtitle": "Ben Kimim",
     "titleMain": "Hakkımda",
     "titleSub": "Yolculuğum",
-    "p1_start": "Modern ve yüksek performanslı web uygulamaları geliştirmeye adanmış tutkulu bir Full-Stack Web Geliştiricisiyim. Yazılım geliştirmedeki yolculuğum, karmaşık sorunları sezgisel ve kullanıcı odaklı dijital deneyimlere dönüştürme konusundaki sürekli arzumla şekilleniyor.",
-    "p1_bold": "Ölçeklenebilir arka uç (backend) mimarilerinden",
-    "p1_end": "mükemmel piksel hassasiyetine sahip ön yüzlere (frontend) kadar uçtan uca eksiksiz çözümler üretmekten keyif alıyorum.",
-    "p2": "GoIT'deki yoğun Full-Stack Geliştirici programını başarıyla tamamlayarak React, JavaScript ve TypeScript gibi teknolojilerde güçlü bir uzmanlık kazandım. İster işbirlikçi çevik (agile) ortamlarda Scrum Master olarak görev alayım, ister tek başıma sağlam uygulamalar dağıtayım; temel odak noktam her zaman temiz, bakımı kolay kod yazmak ve etkili sonuçlar sunmaktır.",
+    "p1_start": "React.js, TypeScript ve JavaScript odaklı bir Frontend Developer olarak HTML5, CSS3 ve responsive tasarım ile kullanıcı odaklı, performanslı web arayüzleri geliştiriyorum.",
+    "p1_bold": "GoIT'in 10 aylık Full Stack Developer programında 4 ekip projesinde Scrum Master, takım lideri ve geliştirici rollerini üstlendim;",
+    "p1_end": "ardından TypeScript, Redux Toolkit ve Firebase kullanarak Travel Trucks, PetLove ve Psychologists Services uygulamalarını uçtan uca bireysel olarak geliştirdim.",
+    "p2": "REST API entegrasyonu, global durum yönetimi, form doğrulama, Pull Request ve Code Review içeren Git tabanlı iş akışları ve Vercel üzerinde dağıtım konularında proje deneyimine sahibim. Odak noktam temiz, sürdürülebilir kod yazmak ve hızlı, erişilebilir arayüzler sunmak.",
     "stats": {
-      "exp": "Yıllık Deneyim",
+      "teamProjects": "Ekip Projesi",
       "projects": "Tamamlanan Proje",
       "certs": "Kazanılan Sertifika",
       "commits": "GitHub Commit'i"
@@ -46,13 +47,14 @@
         "subtitle": "Duyarlı, yüksek performanslı ve kullanıcı odaklı arayüzler geliştirme."
       },
       "backend": {
-        "title": "Arka Yüz (Backend) & Veritabanı",
-        "subtitle": "Ölçeklenebilir sunucu tarafı mimarileri ve güvenli REST API'ler geliştirme."
+        "title": "Backend & API",
+        "subtitle": "Firebase, REST API ve kimlik doğrulama akışlarını arayüze entegre etme."
       },
       "tools": {
-        "title": "Araçlar & DevOps",
-        "subtitle": "Versiyon kontrolü, iş akışı yönetimi ve modern araçların kullanımı.",
-        "teamLead": "Scrum / Çevik (Agile) / Takım Lideri"
+        "title": "Araçlar & İş Akışı",
+        "subtitle": "Versiyon kontrolü, derleme araçları, dağıtım ve çevik ekip çalışması.",
+        "teamLead": "Scrum / Takım Liderliği",
+        "codeReview": "Pull Request & Code Review"
       }
     }
   },
@@ -61,33 +63,33 @@
     "titleMain": "Öne Çıkan ",
     "titleHighlight": "Projeler",
     "items": {
-      "focusFrame": {
-        "role": "Frontend Geliştirici",
-        "desc": "Tamamen HTML ve CSS ile oluşturulmuş, minimalist bir estetiğe ve duyarlı tasarıma sahip, görsel çalışmaları sergilemek üzere tasarlanmış modern bir fotoğrafçılık portföyü."
+      "psychologists": {
+        "role": "Bireysel Proje",
+        "desc": "Kullanıcıların psikologları uzmanlık alanı, derecelendirme ve ücrete göre filtreleyebildiği, favorilere ekleyebildiği ve randevu talep edebildiği full-stack web uygulamasını React ve TypeScript ile geliştirdim. Firebase Authentication ile kayıt/giriş akışlarını, Firebase Realtime Database ile psikolog verisi ve kullanıcıya özel favori yönetimini entegre ettim. Custom Hooks ile yeniden kullanılabilir iş mantığı katmanı tasarladım, React Hook Form ve Yup ile şema tabanlı form doğrulama uyguladım ve CSS Variables ile dinamik çoklu tema (Yeşil, Mavi, Turuncu) sistemi geliştirdim. Vercel üzerinde yayında."
       },
-      "cinemania": {
-        "role": "Frontend Geliştirici",
-        "desc": "Kullanıcıların en yeni filmleri keşfetmesini sağlayan TMDB API entegrasyonu ile desteklenen dinamik bir platform. Gelişmiş arama, yıla göre filtreleme ve kişiselleştirilmiş kütüphane yönetimi özelliklerine sahiptir."
+      "petlove": {
+        "role": "Bireysel Proje",
+        "desc": "Evcil hayvan sahiplendirme platformunda ilan listeleme, filtreleme, favorilere ekleme ve yeni ilan oluşturma akışlarını TypeScript ile tip güvenli şekilde geliştirdim. JWT tabanlı kimlik doğrulamayı, kullanıcıya özel veri yönetimini ve Cloudinary API ile görsel yükleme özelliğini entegre ettim. React Hook Form, Formik ve Yup ile form doğrulamayı kurguladım; global durumu Redux Toolkit ile yönettim."
       },
-      "moneyGuard": {
-        "role": "Scrum Master & Geliştirici",
-        "desc": "Kullanıcıların harcamalarını görsel grafikler ve kategori tabanlı veriler aracılığıyla analiz etmelerini sağlayan finansal yönetim uygulaması. Güvenli token tabanlı oturum yönetimi ve güçlü form doğrulama özellikleri içerir."
+      "travelTrucks": {
+        "role": "Bireysel Proje",
+        "desc": "Karavan kiralama platformunun frontend arayüzünü React.js ile uçtan uca geliştirdim. REST API üzerinden listeleme, arama ve filtreleme akışlarını entegre ettim; asenkron veri ve global durum yönetimini Redux Toolkit ve createAsyncThunk ile yapılandırdım. React Router v6 ile çok sayfalı gezinme yapısını ve yeniden kullanılabilir bileşen mimarisini kurdum."
       },
       "slimMoms": {
         "role": "Takım Lideri & Full-Stack Geliştirici",
-        "desc": "Bireysel hedeflere göre günlük kalori ihtiyacını hesaplayan ve diyet takibini destekleyen full-stack uygulama. Takım lideri olarak proje altyapısını, görev dağılımını ve frontend-backend entegrasyonunu yönettim."
+        "desc": "Sağlık ve beslenme takip uygulaması. 7 kişilik ekibin takım lideri olarak frontend ve backend geliştirmesini koordine ettim; kimlik doğrulama, kullanıcıya özel veri yönetimi ve REST API entegrasyonunu geliştirdim, Vercel ve Render dağıtım süreçlerini yönettim. Pull Request, branch ve merge süreçleriyle kod kalitesini denetledim ve Swagger API dokümantasyonuna katkı sağladım."
       },
-      "travelTrucks": {
+      "moneyGuard": {
+        "role": "Scrum Master & Frontend Geliştirici",
+        "desc": "8 kişilik ekiple geliştirilen finansal yönetim uygulamasında ekip görev takibini ve Scrum süreçlerini yönettim. İstemci tarafı form doğrulamalı kayıt modülünü geliştirdim; GoIT Wallet REST API ve token tabanlı kimlik doğrulama akışlarını entegre ettim, Redux Persist ile oturum verilerinin kalıcılığını sağladım."
+      },
+      "focusFrame": {
+        "role": "Scrum Master & Frontend Geliştirici",
+        "desc": "Vite ile geliştirilen responsive fotoğrafçılık okulu web sitesi. Sayfa düzeni kontrolleri ve hata düzeltmeleriyle performansı optimize ederek PageSpeed Insights masaüstü skorunu 99'a ulaştırdım."
+      },
+      "cinemania": {
         "role": "Frontend Geliştirici",
-        "desc": "Kapsamlı filtreleme, favori yönetimi ve kesintisiz rezervasyon iş akışlarına sahip bir karavan kiralama platformu. Axios ve MockAPI kullanılarak REST API entegrasyonu sağlandı ve global durum (state) yönetimi performans için optimize edildi."
-      },
-      "psychologists": {
-        "role": "Full-Stack Geliştirici",
-        "desc": "Kullanıcıların uzmanlık alanlarına ve danışmanlık ücretlerine göre deneyimli psikologları filtrelemesine olanak tanıyan, Firebase destekli bir randevu rezervasyon sistemi. Dinamik tema seçenekleri sunar ve tip güvenliğini sağlamak için TypeScript ile geliştirilmiştir."
-      },
-      "petlove": {
-        "role": "Full-Stack Geliştirici",
-        "desc": "Kullanıcıların JWT tabanlı kimlik doğrulama ve Cloudinary REST API entegrasyonu ile güvenli bir şekilde ilan oluşturmasına ve yönetmesine olanak tanıyan evcil hayvan sahiplenme platformu. Asenkron veri akışı, Redux Toolkit ile verimli bir şekilde yönetildi."
+        "desc": "10 kişilik ekiple harici film API'si üzerine kurulu responsive film keşif uygulaması. Arama, filtreleme ve film detay modalı işlevlerini geliştirdim; Git iş akışıyla projeyi GitHub Pages üzerinde yayınladım."
       }
     }
   },
@@ -131,7 +133,7 @@
     }
   },
   "footer": {
-    "bio": "Ölçeklenebilir, modern ve kullanıcı odaklı web uygulamaları geliştirmeye kendini adamış Full-Stack Geliştirici.",
+    "bio": "React ve TypeScript ile kullanıcı odaklı, yüksek performanslı web arayüzleri geliştiren Frontend Developer.",
     "links": {
       "github": "GitHub",
       "linkedin": "LinkedIn",
